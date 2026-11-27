@@ -1,16 +1,15 @@
-# React + Vite
+# React Routing & Firebase Authentication
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Student Name:** Tanoy Karmakar
+**Student ID:** C243055
+**Course:** Tools & Technologies for Internet Programming
 
-Currently, two official plugins are available:
+## Features
+- React Router with 5 pages (Home, Login, Register, Dashboard, Profile)
+- Firebase Email/Password Authentication
+- Protected Routes (Dashboard, Profile)
+- Persistent login after refresh
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+npm install
+npm run dev
